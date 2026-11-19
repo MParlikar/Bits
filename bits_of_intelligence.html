@@ -55,7 +55,7 @@ html,body{height:100%;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sa
 <div class="app" id="app">
   <div class="topbar">
     <span class="topbar-title">BITS OF INTELLIGENCE</span>
-    <button class="cat-btn active" onclick="switchCat(0)">Circulation</button>
+    <button class="cat-btn active" onclick="switchCat(0)">Skin</button>
     <button class="cat-btn" onclick="switchCat(1)">Farming</button>
     <button class="cat-btn" onclick="switchCat(2)">Shapes</button>
     <button class="cat-btn" onclick="switchCat(3)">Elements</button>
@@ -63,7 +63,7 @@ html,body{height:100%;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sa
     <button class="fs-btn" onclick="goFS()">Full screen</button>
   </div>
   <div class="stage">
-    <div class="cat-label" id="cat-label">The Circulatory System</div>
+    <div class="cat-label" id="cat-label">The Components of Skin</div>
     <div class="card-wrap">
       <div class="card" id="card" onclick="flipCard()">
         <div class="face" id="front"></div>
@@ -106,27 +106,27 @@ function doRetry(btn,ef,contain,w){loadImg(btn.parentElement.parentElement,decod
 
 // Every img: filename verified as a real Wikimedia Commons file before inclusion
 var CATS=[
-{title:'The Circulatory System',cards:[
-  {title:'The Circulatory System',sub:'your body delivery network',img:'Circulatory System en.svg',containImg:true,
-   facts:['It is made of your heart and blood vessels and blood','It carries oxygen and food to every cell in your body','It also carries away waste like carbon dioxide','It is also called the cardiovascular system','Red lines in diagrams show oxygen-rich blood','Blue lines show blood returning to the heart','Laid end to end your blood vessels would circle Earth twice','Blood makes a full trip round your body in about a minute','William Harvey explained how blood circulates in 1628','It works nonstop day and night your whole life']},
-  {title:'The Heart',sub:'the pump that never stops',img:'Blausen 0451 Heart Anterior.png',containImg:true,
-   facts:['Your heart is a strong muscle about the size of your fist','It sits in your chest between your two lungs','Your rib cage protects it','It pumps blood all around your body','It beats about 100 thousand times every day','Children have faster heartbeats than grown-ups','The lub dub sound is its valves snapping shut','Doctors listen to it with a stethoscope','It has its own electrical signals that make it beat','Exercise makes your heart stronger']},
-  {title:'Inside the Heart',sub:'four rooms and four doors',img:'Blausen 0457 Heart SectionalAnatomy.png',containImg:true,
-   facts:['The heart has four rooms called chambers','The two top chambers are called atria','The two bottom chambers are called ventricles','The right side pumps blood to the lungs','The left side pumps blood to the rest of the body','A wall called the septum keeps the two sides apart','Four valves work like one-way doors','Valves stop blood from flowing backwards','The left ventricle has the thickest and strongest wall','Blood picks up fresh oxygen in the lungs']},
-  {title:'Arteries',sub:'carrying blood away from the heart',img:'Blausen 0607 LegArteries.png',containImg:true,
-   facts:['Arteries carry blood away from the heart','Most arteries carry bright red oxygen-rich blood','They have thick stretchy muscular walls','The biggest artery is called the aorta','The aorta is about as wide as a garden hose','Arteries branch into smaller and smaller tubes','Your pulse is your arteries stretching with each heartbeat','You can feel your pulse on your wrist or neck','Blood in arteries is pushed along with strong pressure','Diagrams usually colour arteries red']},
-  {title:'Veins',sub:'carrying blood back to the heart',img:'Blausen 0609 LegVeins.png',containImg:true,
-   facts:['Veins carry blood back to the heart','Their blood has given away most of its oxygen','Diagrams colour veins blue but blood is never blue','Veins only look blue because of how light passes through skin','Veins have thinner walls than arteries','Tiny valves inside stop blood flowing backwards','Leg muscles squeeze veins to push blood upwards','The biggest veins are called the vena cava','Blood in veins moves more gently than in arteries','Nurses usually take blood samples from a vein']},
-  {title:'Capillaries',sub:'the tiniest blood vessels',img:'Capillary.svg',containImg:true,
-   facts:['Capillaries are the smallest blood vessels','Their walls are only one cell thick','They are much thinner than a hair','Red blood cells pass through them in single file','They join the arteries to the veins','Oxygen and food pass through their walls into your cells','Waste passes from your cells back into the blood','You have billions of capillaries','Most of the length of your blood vessels is capillaries','When capillaries in your face widen you blush']},
-  {title:'Blood',sub:'the river of life',img:'Venous and arterial blood.jpg',containImg:true,
-   facts:['A grown-up has about five litres of blood','Children have less because they are smaller','Blood is made of plasma and cells','Plasma is the watery yellow part','Plasma makes up more than half of your blood','Blood cells are made inside your bones','Blood is bright red when it carries lots of oxygen','It is darker red when it carries less oxygen','People have different blood groups like A and B and O','Giving blood can help save the lives of others']},
-  {title:'Red Blood Cells',sub:'the oxygen carriers',img:'Blausen 0761 RedBloodCells.png',containImg:true,
-   facts:['Red blood cells carry oxygen around your body','They are the most common cells in your blood','They are shaped like a doughnut without a hole','This shape lets them bend through tiny capillaries','They get their colour from haemoglobin','Haemoglobin contains iron','Red blood cells have no nucleus','Each one lives for about 120 days','Your bone marrow makes millions of new ones every second','One tiny drop of blood holds millions of them']},
-  {title:'White Blood Cells',sub:'the germ fighters',img:'Blausen 0909 WhiteBloodCells.png',containImg:true,
-   facts:['White blood cells protect you from germs','They are part of your immune system','There are several different kinds','Some swallow germs whole','Others make antibodies that mark germs for attack','They can squeeze out of blood vessels to reach an infection','They are much rarer than red blood cells','Your body makes more of them when you are ill','They are made in your bone marrow','Pus is made mostly of white blood cells']},
-  {title:'Platelets',sub:'the clot makers',img:'Blausen 0740 Platelets.png',containImg:true,
-   facts:['Platelets help stop bleeding','They are tiny pieces of much bigger cells','Their name means little plates','When you cut yourself they rush to the wound','They turn spiky and sticky as you can see here','They clump together to plug the hole','They help make a clot that becomes a scab','Each platelet lives for about a week','They are made in your bone marrow','They are much smaller than red blood cells']}
+{title:'The Components of Skin',cards:[
+  {title:'The Skin',sub:'your biggest organ',img:'Blausen 0810 SkinAnatomy 01.png',containImg:true,
+   facts:['Skin is the largest organ of your body','A grown-up has about two square metres of skin','It has three main layers','It is a waterproof shield for your body','It keeps germs out','It helps keep your body at the right temperature','It lets you feel touch and heat and pain','It makes vitamin D when sunlight shines on it','It is thinnest on your eyelids and thickest on your feet','You shed tens of thousands of skin cells every minute']},
+  {title:'Epidermis',sub:'the outer layer',img:'502 Layers of epidermis.jpg',containImg:true,
+   facts:['The epidermis is the top layer of your skin','It is the part you can see and touch','It is made of many thin layers of cells','New cells are made at the bottom of the epidermis','They slowly move up to the surface','The top cells are flat and dead','They are filled with a tough material called keratin','The dead cells flake off and are replaced','Your epidermis renews itself about every month','It has no blood vessels of its own']},
+  {title:'Dermis',sub:'the middle layer',img:'Blausen 0802 Skin DermalCirculation.png',containImg:true,
+   facts:['The dermis lies just under the epidermis','It is much thicker than the epidermis','It holds blood vessels and nerves','Hair follicles and sweat glands start here','Collagen makes the dermis strong','Elastin makes it stretchy so it springs back','Its blood vessels widen to let heat out when you are hot','That is why your face goes red when you run','Bumps on top of the dermis make your fingerprints','Tattoo ink sits in the dermis']},
+  {title:'Hypodermis',sub:'the fat layer underneath',img:'Skin.png',containImg:true,
+   facts:['The hypodermis is the deepest layer under your skin','It is also called the subcutaneous layer','Subcutaneous means under the skin','It is made mostly of fat','The fat keeps you warm like a blanket','It cushions your body against bumps','It stores energy for your body to use later','It joins your skin to the muscles underneath','Large blood vessels and nerves pass through it','Some medicines are injected into this layer']},
+  {title:'Hair Follicles',sub:'where hair grows',img:'Blausen 0437 HairFollicleAnatomy.png',containImg:true,
+   facts:['A hair follicle is a tiny pocket in your skin','Each hair grows from the bottom of its follicle','You have about five million hair follicles','Your palms and the soles of your feet have none','Hair is made of keratin just like your nails','A tiny muscle can pull each hair upright','That is what makes goosebumps','Each follicle has its own oil gland','The shape of the follicle helps decide if hair is curly','Most people lose 50 to 100 hairs a day']},
+  {title:'Sweat Glands',sub:'your cooling system',img:'Human skin structure.svg',containImg:true,
+   facts:['Sweat glands are coiled tubes deep in your skin','You have between two and four million of them','Sweat travels up a tube to a tiny hole called a pore','Sweat is mostly water with a little salt','As sweat dries it cools your body down','Your palms and feet and forehead have the most','Fresh sweat has almost no smell','Body odour comes from germs that feed on sweat','You can sweat when you are nervous too','Drinking water replaces what you sweat out']},
+  {title:'Oil Glands',sub:'natural skin moisturiser',img:'Hair follicle-en.svg',containImg:true,
+   facts:['Oil glands are also called sebaceous glands','They make an oily substance called sebum','Most oil glands open into a hair follicle','Sebum keeps your skin and hair soft','It helps make your skin waterproof','It also helps protect against some germs','Your face and scalp have the most oil glands','Your palms and soles have none','They become much busier in the teenage years','Blocked oil glands can cause spots']},
+  {title:'Melanin',sub:'what gives skin its colour',img:'Illu skin02.jpg',containImg:true,
+   facts:['Melanin gives colour to your skin and hair and eyes','It is made by cells called melanocytes','Melanocytes sit at the bottom of the epidermis','Most people have about the same number of melanocytes','Skin colours differ in how much melanin is made','Melanin helps protect skin from the sun','Sunlight makes skin produce more melanin','That is what makes a suntan','Freckles are small clusters of melanin','Red hair comes from a reddish kind of melanin']},
+  {title:'Touch Receptors',sub:'how skin feels the world',img:'Blausen 0809 Skin TactileReceptors.png',containImg:true,
+   facts:['Touch receptors are special nerve endings in your skin','Different receptors sense different feelings','Some feel a light touch','Some feel deep pressure and shaking','Free nerve endings feel pain and heat and cold','Some receptors are wrapped in layers like an onion','Nerves around hair roots feel hairs move','That is how you feel a tiny bug on your arm','Your fingertips and lips have the most receptors','Touch signals race along nerves to your brain']},
+  {title:'Nails',sub:'tough tips for fingers and toes',img:'Fingernail label (enwiki).jpg',containImg:true,
+   facts:['Nails are made of keratin just like hair','The hard part is called the nail plate','The pale half moon is called the lunula','Nails grow from a root hidden under the skin','The pink colour comes from blood vessels underneath','Fingernails grow about three millimetres a month','Toenails grow much more slowly','A fingernail takes about six months to grow back fully','Nails do not hurt when you cut them','Nails protect your fingertips and help you pick things up']}
 ]},
 {title:'The History of Agriculture',cards:[
   {title:'The First Farmers',sub:'the Fertile Crescent — about 12000 years ago',img:'Fertile Crescent.png',containImg:true,
